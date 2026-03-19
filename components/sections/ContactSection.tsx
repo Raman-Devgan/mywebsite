@@ -12,7 +12,7 @@ const INFO_ROWS = [
   { label: "Response", value: SITE_DATA.responseTime },
 ];
 
-import { Instagram, Twitter, Mail, Linkedin } from "lucide-react";
+import { Instagram, Twitter, Mail } from "lucide-react";
 import { useState } from "react";
 
 export function ContactSection() {
@@ -21,7 +21,7 @@ export function ContactSection() {
   const SOCIAL_LINKS = [
     { icon: Instagram, href: "https://www.instagram.com/ramandevgan21?igsh=cHJpcHNtbHFyYmdt", label: "Instagram" },
     { icon: Twitter, href: "https://x.com/Ramandevgan_ofc", label: "Twitter" },
-    { icon: Linkedin, href: "https://www.linkedin.com/in/raman-devgan-7451aa385/", label: "LinkedIn" },
+
     { icon: Mail, href: "#", label: "Gmail", isEmail: true },
   ];
 
